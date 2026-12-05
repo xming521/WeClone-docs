@@ -5,7 +5,7 @@ layout: home
 hero:
   name: "WeClone"
   text: "Build a portrait of your life"
-  tagline: Assistants that know you. Clones that talk like you.
+  tagline: Assistants that know you better. Clones that sound more like you.
   image: 
     src: /img/logo/weclone-mark.svg
     alt: "weclone-hero-image"

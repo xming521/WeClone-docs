@@ -5,7 +5,7 @@ layout: home
 hero:
   name: "WeClone"
   text: "绘制你的人生画像"
-  tagline: 让助手懂你，让分身像你
+  tagline: 让助手更懂你，让分身更像你
   image: 
     src: /img/logo/weclone-mark.svg
     alt: "weclone-hero-image"
