@@ -24,6 +24,7 @@ weclone-cli build-profile
 | `--purpose assistant\|clone` | 用途，不指定时交互选择 |
 | `--output-dir <目录>` | 结果目录，必须是新目录。默认在 `dataset/res_csv/agent/profile_runs/` 下按时间新建 |
 | `--max-context-tokens <上限>` | 记忆整理和画像生成的输入 Token 上限。Codex 后端默认读取模型的上下文长度，API 后端必须指定 |
+| `--csv-folder <目录>` | 按[通用 CSV 格式](../deploy/export-chat-history.md#通用-csv-格式)读这个目录里的聊天，不用配置里的 `platform` 和 `csv_folder`，例如 `import-whatsapp` 转出的 `dataset/whatsapp` |
 
 ## 流程
 

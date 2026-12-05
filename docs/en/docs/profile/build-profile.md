@@ -24,6 +24,7 @@ Before it starts, the command line shows the result directory, what will be extr
 | `--purpose assistant\|clone` | The purpose. Asked interactively when omitted |
 | `--output-dir <dir>` | Result directory, which must be new. Defaults to a new timestamped directory under `dataset/res_csv/agent/profile_runs/` |
 | `--max-context-tokens <limit>` | Input token limit for memory organization and the hierarchy. The Codex backend reads the model's context length by default. The API backend requires it |
+| `--csv-folder <dir>` | Read the chats in this folder in the [generic CSV format](../deploy/export-chat-history.md#generic-csv-format) instead of `platform` and `csv_folder` in the config, such as the `dataset/whatsapp` that `import-whatsapp` writes |
 
 ## Stages
 
