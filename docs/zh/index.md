@@ -4,8 +4,8 @@ layout: home
 
 hero:
   name: "WeClone"
-  text: "绘制你的人生画像"
-  tagline: 让助手更懂你，让分身更像你
+  text: "让 AI 更有活人感"
+  tagline: 让分身更像你，让助手更懂你
   image: 
     src: /img/logo/weclone-mark.svg
     alt: "weclone-hero-image"
@@ -18,6 +18,10 @@ hero:
       link: https://github.com/xming521/WeClone/
 
 features:
+  - icon: 🎭
+    title: 专属数字分身
+    details: 用聊天记录微调大模型，让 AI 更有活人感。通过 AstrBot、LangBot 部署至 Telegram、Discord、Slack、飞书等平台，训练数据经过隐私信息过滤。
+
   - icon: 🗺️
     title: 交互式人生画像
     details: 画像按板块与主题逐层组织，每条事实均可追溯原文，支持逐条审核与修改。可通过 Codex 或任意 OpenAI 兼容 API 抽取画像。
@@ -25,10 +29,6 @@ features:
   - icon: 🧠
     title: 接入个人助手
     details: Claude Code、Codex、dots、Muse、Grok Bot 等个人助手可以通过 MCP 或记忆使用你的画像。提供哪些板块、到哪个隐私级别由你决定。
-
-  - icon: 🎭
-    title: 专属数字分身
-    details: 基于聊天记录微调开源模型，并通过 AstrBot、LangBot 部署至 Telegram、Discord、Slack、飞书等平台。训练数据经过隐私信息过滤。
 
   - icon: 🗣️
     title: 语言风格分析

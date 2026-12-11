@@ -14,8 +14,8 @@ WeClone 从你的数字生活中提炼身份、目标、偏好与近况，按工
 
 | 路线 | 做什么 | 需要什么 |
 |---|---|---|
-| [人生画像与助手接入](../profile/build-profile.md) | 抽取并整理画像，在网页上逐条审核，提供给 Claude Code、Codex、dots、Muse、Grok Bot 等个人助手 | 基础安装，Codex CLI 或任意 OpenAI 兼容 API，不需要 GPU |
 | [微调分身](../deploy/hardware.md) | 用聊天记录微调开源模型，接入 AstrBot、LangBot 等聊天机器人平台 | NVIDIA GPU，默认模型以 LoRA 微调约需 16GB 显存 |
+| [人生画像与助手接入](../profile/build-profile.md) | 抽取并整理画像，在网页上逐条审核，提供给 Claude Code、Codex、dots、Muse、Grok Bot 等个人助手 | 基础安装，Codex CLI 或任意 OpenAI 兼容 API，不需要 GPU |
 
 两条路线共用[安装与配置](../deploy/environment.md)和[准备数据](../deploy/export-chat-history.md)，可以只走其中一条。由大模型结合画像、记忆与语言风格驱动的 Agent 分身还在开发中。
 

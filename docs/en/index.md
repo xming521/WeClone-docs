@@ -4,8 +4,8 @@ layout: home
 
 hero:
   name: "WeClone"
-  text: "Build a portrait of your life"
-  tagline: Assistants that know you better. Clones that sound more like you.
+  text: "AI that feels more human"
+  tagline: Clones that sound more like you. Assistants that know you better.
   image: 
     src: /img/logo/weclone-mark.svg
     alt: "weclone-hero-image"
@@ -18,6 +18,10 @@ hero:
       link: https://github.com/xming521/WeClone/
 
 features:
+  - icon: 🎭
+    title: Your own AI clone
+    details: Fine-tune an LLM on your chat history for AI that feels more human. Deploy it to Telegram, Discord, Slack, Feishu and more through AstrBot or LangBot. Training data is filtered for personal information.
+
   - icon: 🗺️
     title: Interactive life portrait
     details: Your portrait is organized by domain and topic. Every fact traces back to its source and can be reviewed and edited. Extraction runs through Codex or any OpenAI-compatible API.
@@ -25,10 +29,6 @@ features:
   - icon: 🧠
     title: Connect personal assistants
     details: Claude Code, Codex, dots, Muse, Grok Bot and other personal assistants use your portrait through MCP or their memory. You choose which domains and privacy levels they get.
-
-  - icon: 🎭
-    title: Your own AI clone
-    details: Fine-tune an open model on your chat history and deploy it to Telegram, Discord, Slack, Feishu and more through AstrBot or LangBot. Training data is filtered for personal information.
 
   - icon: 🗣️
     title: Speaking style analysis

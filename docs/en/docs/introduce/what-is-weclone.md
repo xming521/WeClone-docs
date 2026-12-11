@@ -14,8 +14,8 @@ See [Architecture](./architecture.md) for the full overview, the levels of the p
 
 | Route | What it does | What it needs |
 |---|---|---|
-| [Life portrait and assistants](../profile/build-profile.md) | Extract and organize your portrait, review it fact by fact in the web UI, and share it with personal assistants such as Claude Code, Codex, dots, Muse and Grok Bot | The base install and the Codex CLI or any OpenAI-compatible API. No GPU |
 | [Fine-tuned clone](../deploy/hardware.md) | Fine-tune an open model on your chat history and connect it to bot platforms such as AstrBot and LangBot | An NVIDIA GPU. The default model with LoRA needs about 16GB of VRAM |
+| [Life portrait and assistants](../profile/build-profile.md) | Extract and organize your portrait, review it fact by fact in the web UI, and share it with personal assistants such as Claude Code, Codex, dots, Muse and Grok Bot | The base install and the Codex CLI or any OpenAI-compatible API. No GPU |
 
 Both routes share [Installation](../deploy/environment.md) and [Preparing Data](../deploy/export-chat-history.md), and you can follow just one of them. The agent clone, driven by a large model from your portrait, memories and speaking style, is still in development.
 
