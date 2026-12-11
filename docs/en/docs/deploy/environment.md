@@ -17,11 +17,10 @@ git clone https://github.com/xming521/WeClone.git && cd WeClone
 uv venv .venv --python=3.12
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 uv pip install -e .
-cp settings.template.jsonc settings.jsonc
 ```
 
 > [!NOTE]
-> All settings live in `settings.jsonc`, described in [Configuration File](../config/weclone-config.md). Use `weclone-cli --config-path <file>` or the `WECLONE_CONFIG_PATH` environment variable to point to another file.
+> All settings live in `settings.jsonc`, which the first `weclone-cli` command copies from `settings.template.jsonc`. They are described in [Configuration File](../config/weclone-config.md). Use `weclone-cli --config-path <file>` or the `WECLONE_CONFIG_PATH` environment variable to point to another file.
 
 ## Model backend
 

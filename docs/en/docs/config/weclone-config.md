@@ -1,10 +1,6 @@
 # Configuration File (`settings.jsonc`)
 
-WeClone reads `settings.jsonc` in the project root by default. Start from a copy of `settings.template.jsonc`:
-
-```bash
-cp settings.template.jsonc settings.jsonc
-```
+WeClone reads `settings.jsonc` in the project root by default. If the file doesn't exist, running a `weclone-cli` subcommand copies it from `settings.template.jsonc`.
 
 To use another file, run `weclone-cli --config-path <path> <command>` or set the `WECLONE_CONFIG_PATH` environment variable. The file may contain comments. If `version` differs from the config version the project expects, WeClone prints a warning at startup. Update your config against the template in that case, and see [Upgrading from 0.3](../introduce/upgrade.md) for older versions.
 

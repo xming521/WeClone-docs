@@ -1,12 +1,8 @@
 # 配置文件 (`settings.jsonc`)
 
-WeClone 默认读取项目根目录的 `settings.jsonc`。从 `settings.template.jsonc` 复制一份开始修改：
+WeClone 默认读取项目根目录的 `settings.jsonc`。没有这个文件时，运行 `weclone-cli` 子命令会从 `settings.template.jsonc` 复制一份。
 
-```bash
-cp settings.template.jsonc settings.jsonc
-```
-
-也可以用 `weclone-cli --config-path <路径> <命令>` 或环境变量 `WECLONE_CONFIG_PATH` 指定其他配置文件。文件支持注释。`version` 与项目要求的配置版本不一致时，启动会给出警告，此时请对照模板更新配置，从旧版本升级见[从 0.3 版本升级](../introduce/upgrade.md)。
+要读取其他文件，可以用 `weclone-cli --config-path <路径> <命令>` 或环境变量 `WECLONE_CONFIG_PATH` 指定。文件支持注释。`version` 与项目要求的配置版本不一致时，启动会给出警告，此时请对照模板更新配置，从旧版本升级见[从 0.3 版本升级](../introduce/upgrade.md)。
 
 下文只列出常用配置项，表中的默认值是模板中的值。
 
